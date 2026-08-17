@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: tests.account.AccountLifecycleTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.734 s -- in tests.account.AccountLifecycleTest

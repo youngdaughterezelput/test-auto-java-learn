@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: tests.catalog_page.CatalogPageTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 28.13 s -- in tests.catalog_page.CatalogPageTest
