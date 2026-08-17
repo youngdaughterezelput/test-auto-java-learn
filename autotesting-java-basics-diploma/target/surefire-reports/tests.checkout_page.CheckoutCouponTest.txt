@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: tests.checkout_page.CheckoutCouponTest
--------------------------------------------------------------------------------
-Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.537 s -- in tests.checkout_page.CheckoutCouponTest

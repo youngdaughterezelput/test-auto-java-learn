@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: tests.main_page.HomePageTest
--------------------------------------------------------------------------------
-Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 34.76 s -- in tests.main_page.HomePageTest
